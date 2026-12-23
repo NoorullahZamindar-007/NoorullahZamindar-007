@@ -49,7 +49,7 @@ I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building i
 | Noor Nano · Mini · Wiki · Vision · Medium v1.0 | Language & vision foundations | small | published on Hugging Face |
 
 <div align="center">
-<a href="https://huggingface.co/Noor-Khan"><img src="https://img.shields.io/badge/🤗%20All%20models-Noor--Khan-FFD21E?style=for-the-badge" alt="Hugging Face models"/></a>
+<a href="https://huggingface.co/Noor-Khan"><img src="https://img.shields.io/badge/All%20models-Noor--Khan-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face models"/></a>
 </div>
 
 ---
@@ -114,9 +114,9 @@ I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building i
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=NoorullahZamindar-007&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NoorullahZamindar-007&theme=tokyo-night&hide_border=true" alt="Contribution graph" width="100%"/>
+<img src="https://ghchart.rshah.org/2c5364/NoorullahZamindar-007" alt="Contribution chart" width="100%"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=NoorullahZamindar-007&theme=tokyonight&no-frame=true&row=1" alt="GitHub trophies"/>
+<a href="https://github.com/NoorullahZamindar-007/learn-machine-learning-with-44-projects"><img src="https://github-readme-stats.vercel.app/api/pin/?username=NoorullahZamindar-007&repo=learn-machine-learning-with-44-projects&theme=tokyonight&hide_border=true" alt="44 ML Projects"/></a>
 
 </div>
 
