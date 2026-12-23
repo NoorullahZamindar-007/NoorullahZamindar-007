@@ -1,178 +1,144 @@
-# 🚀 Noorullah Zamindar
+<div align="center">
 
-### AI Engineer | Machine Learning Engineer | Automation Systems Developer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Noorullah%20Zamindar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Data%20Scientist%20%7C%20AI%20Agents%2C%20LLMs%20%26%20Computer%20Vision&descAlignY=58&descSize=17" width="100%" alt="Noorullah Zamindar"/>
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+Engineer;Machine+Learning+Engineer;Automation+Systems+Developer;Data+Scientist;AI+Research+Enthusiast" />
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=820&lines=Building+AI+models+from+scratch;AI+Agents+%2B+LLMs+%2B+Computer+Vision;Founder+%40+ARK+AI;10+published+models+on+Hugging+Face;Kabul%2C+Afghanistan+%E2%86%92+the+world" alt="Typing SVG"/></a>
+
+<p>
+<a href="https://www.linkedin.com/in/noorullah-zamindar-4975a328a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://huggingface.co/Noor-Khan"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
+<a href="https://www.kaggle.com/cricket123456"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+<a href="https://noorullahzamindar-007.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:noorullahzamindar9@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
----
+<img src="https://komarev.com/ghpvc/?username=NoorullahZamindar-007&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/NoorullahZamindar-007?label=Followers&style=flat-square&color=2c5364" alt="Followers"/>
+<img src="https://img.shields.io/badge/Base-Kabul%2C%20Afghanistan-2c5364?style=flat-square" alt="Kabul"/>
+<img src="https://img.shields.io/badge/Open%20to-Remote%20AI%20Roles-00b894?style=flat-square" alt="Open to remote"/>
 
-# 👨‍💻 About Me
-
-I am an **Artificial Intelligence Engineer and Data Scientist** with **5+ years of experience in programming, machine learning, and automation systems**.
-
-My work focuses on building **AI-powered applications, intelligent automation systems, predictive analytics platforms, and data-driven solutions**.
-
-I am passionate about **AI research, cybersecurity applications of AI, and scalable machine learning systems**.
-
-🎓 Computer Science Graduate (Software Engineering)
-🤖 AI / ML Trainer (UNDP Programs)
-📊 Data Scientist & Automation Engineer
-📚 Author of **Human and Machine**
+</div>
 
 ---
 
-# 🔬 Research Interests
+## 👨‍💻 About Me
 
-* Artificial Intelligence
-* Deep Learning
-* AI Agents & Automation Systems
-* Cybersecurity with AI
-* Predictive Analytics
-* Intelligent Decision Systems
+I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building intelligent systems with **AI agents, LLMs, and computer vision** — and training **small models from scratch**, not just calling APIs.
 
----
-
-# 🧠 Featured Projects
-
-### Facial Emotion Recognition
-
-Deep learning model to detect emotions using **OpenCV, TensorFlow, and CNN architectures**.
-
-### AI Email Auto-Responder
-
-AI agent that automatically **reads emails and generates intelligent replies** using APIs and AI models.
-
-### AI Customer Support Chatbot
-
-AI chatbot capable of **handling customer queries automatically via web interface**.
-
-### Cybersecurity Threat Detection
-
-Machine learning models for **detecting cyber threats and security vulnerabilities**.
-
-### AI POS System with Business Analytics
-
-Point-of-sale desktop application integrated with **AI analytics for sales insights**.
-
-### Car Reservation Web Application
-
-Developed using **Flask backend and Flutter frontend** for transportation services.
+- 🚀 **Founder @ [ARK AI](https://ark-ai-255.pages.dev/)** — *Understanding Reality Through Intelligence* (Los Angeles · Kabul, remote)
+- 🧠 **10 models trained from scratch and published** on [Hugging Face](https://huggingface.co/Noor-Khan), each with real evaluation metrics
+- 🤖 AI/ML trainer & researcher — UNDP online volunteer (2025), Islamic Relief freelancing trainer, university visiting lecturer
+- 🎓 BCS Software Engineering, Rana University — **CGPA 3.97, Grade A+**
+- 📚 Author of *Human and Machine*; research on agentic-AI error propagation under peer review
+- 🌍 Native Pashto · fluent Dari, Urdu & English
+- 💼 Open to **remote AI / ML / Data Science roles** worldwide
 
 ---
 
-# 🛠 Tech Stack
+## 🧠 Models I Trained From Scratch
 
-### Languages
+> Every model below was designed, trained, and evaluated by me — honest metrics, no inflated numbers.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
+| Model | Task | Parameters | Result |
+|---|---|---:|---|
+| [Noor Digit Vision v1.0](https://huggingface.co/Noor-Khan/noor-digit-vision-v1.0) | MNIST digit recognition (residual CNN) | 323,890 | **99.63%** test accuracy |
+| [Noor Fashion Vision v1.0](https://huggingface.co/Noor-Khan/noor-fashion-vision-v1.0) | Fashion-MNIST (residual CNN) | 870,122 | **94.69%** test accuracy |
+| [Noor Math Tiny v1.0](https://huggingface.co/Noor-Khan) | Arithmetic reasoning | small | **88.98%** exact-match |
+| [Noor Code Tiny v1.0](https://huggingface.co/Noor-Khan/noor-code-tiny-v1.0) | Python code LM (Transformer) | 14,469,120 | val loss **0.7323** · ppl **2.08** |
+| [Noor Emotion Tiny v1.0](https://huggingface.co/Noor-Khan/noor-emotion-tiny-v1.0) | Emotion classification, 7 classes | 6,249,735 | **65.12%** acc · macro-F1 **0.597** |
+| Noor Nano · Mini · Wiki · Vision · Medium v1.0 | Language & vision foundations | small | published on Hugging Face |
 
----
-
-### AI / ML
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)
-![Scikit](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge\&logo=scikit-learn\&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge\&logo=opencv\&logoColor=white)
-
----
-
-### Data Science
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge\&logo=python)
+<div align="center">
+<a href="https://huggingface.co/Noor-Khan"><img src="https://img.shields.io/badge/🤗%20All%20models-Noor--Khan-FFD21E?style=for-the-badge" alt="Hugging Face models"/></a>
+</div>
 
 ---
 
-### Backend
+## 🛠️ Tech Stack
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask)
+<div align="center">
 
----
+**Languages**
 
-### Databases
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge\&logo=sqlite)
+**AI / ML**
 
----
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-27338E?style=for-the-badge&logo=opencv&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logo=yolo&logoColor=black)
 
-# ⚙️ Automation Tools
+**Data**
 
-* Zapier
-* n8n
-* Make (Integromat)
-* API Integrations
-* Webhooks
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 
----
+**Backend & Tools**
 
-# 📊 GitHub Stats
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=NoorullahZamindar-007&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoorullahZamindar-007&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🔥 GitHub Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NoorullahZamindar-007&theme=tokyo-night"/>
-
-</p>
+</div>
 
 ---
 
-# 🏆 GitHub Achievements
+## 🚀 Featured Work
 
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=NoorullahZamindar-007&theme=tokyonight"/>
-
-</p>
-
----
-
-# 📈 Profile Visitors
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=NoorullahZamindar-007&label=Profile%20views&color=0e75b6&style=flat"/>
-
-</p>
+- 🤖 **[ARK AI](https://ark-ai-255.pages.dev/)** — AI-first technology company: Knowledge AI, Insight, Automate · [LinkedIn](https://www.linkedin.com/company/ark-ai-af/)
+- 📄 **Chat with PDF (RAG)** — retrieval-augmented document Q&A with vector search
+- ✋ **Vision Hands** — real-time hand-tracking computer vision
+- 📈 **[Learn Machine Learning with 44 Projects](https://github.com/NoorullahZamindar-007/learn-machine-learning-with-44-projects)** — one complete ML project every day, best honest model wins
+- 🏏 AI for cricket — bowling-action and sports analytics
 
 ---
 
-# 🌍 Connect With Me
+## 📊 GitHub Stats
 
-LinkedIn
-[https://www.linkedin.com/in/noorullah-zamindar-4975a328a/](https://www.linkedin.com/in/noorullah-zamindar-4975a328a/)
+<div align="center">
 
-Portfolio
-[https://noorullahzamindar-007.github.io/Portfolio/](https://noorullahzamindar-007.github.io/Portfolio/)
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=NoorullahZamindar-007&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoorullahZamindar-007&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
-GitHub
-[https://github.com/NoorullahZamindar-007](https://github.com/NoorullahZamindar-007)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=NoorullahZamindar-007&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-Email
-[noorullahzamindar9@gmail.com](mailto:noorullahzamindar9@gmail.com)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=NoorullahZamindar-007&theme=tokyo-night&hide_border=true" alt="Contribution graph" width="100%"/>
 
----
+<img src="https://github-profile-trophy.vercel.app/?username=NoorullahZamindar-007&theme=tokyonight&no-frame=true&row=1" alt="GitHub trophies"/>
 
-⭐ If you like my work, consider **starring the repositories** and connecting with me!
+</div>
 
 ---
 
-💡 *Building intelligent systems powered by Artificial Intelligence and automation.*
+## 🔬 Research Interests
+
+`AI Agents` · `Large Language Models` · `Computer Vision` · `Small Models From Scratch` · `Predictive Analytics` · `Intelligent Automation`
 
 ---
+
+<div align="center">
+
+### 🌍 Let's Connect
+
+<a href="https://www.linkedin.com/in/noorullah-zamindar-4975a328a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://huggingface.co/Noor-Khan"><img src="https://img.shields.io/badge/Hugging%20Face-Noor--Khan-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
+<a href="https://www.kaggle.com/cricket123456"><img src="https://img.shields.io/badge/Kaggle-cricket123456-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+<a href="mailto:noorullahzamindar9@gmail.com"><img src="https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+⭐ *If you like my work, star a repository and let's build intelligent systems together.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
+
+</div>
