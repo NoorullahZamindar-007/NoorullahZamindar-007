@@ -1,8 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Noorullah%20Zamindar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Data%20Scientist%20%7C%20AI%20Agents%2C%20LLMs%20%26%20Computer%20Vision&descAlignY=58&descSize=17" width="100%" alt="Noorullah Zamindar"/>
+<img src="./assets/header.svg" width="100%" alt="Noorullah Zamindar"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=820&lines=Building+AI+models+from+scratch;AI+Agents+%2B+LLMs+%2B+Computer+Vision;Founder+%40+ARK+AI;10+published+models+on+Hugging+Face;Kabul%2C+Afghanistan+%E2%86%92+the+world" alt="Typing SVG"/></a>
 
 <p>
 <a href="https://www.linkedin.com/in/noorullah-zamindar-4975a328a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -139,6 +138,5 @@ I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building i
 
 ⭐ *If you like my work, star a repository and let's build intelligent systems together.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
