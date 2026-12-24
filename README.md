@@ -25,7 +25,7 @@
 I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building intelligent systems with **AI agents, LLMs, and computer vision** — and training **small models from scratch**, not just calling APIs.
 
 - 🚀 **Founder @ [ARK AI](https://ark-ai-255.pages.dev/)** — *Understanding Reality Through Intelligence* (Los Angeles · Kabul, remote)
-- 🧠 **10 models trained from scratch and published** on [Hugging Face](https://huggingface.co/Noor-Khan), each with real evaluation metrics
+- 🧠 **11 models trained from scratch and published** on [Hugging Face](https://huggingface.co/Noor-Khan), each with real evaluation metrics
 - 🤖 AI/ML trainer & researcher — UNDP online volunteer (2025), Islamic Relief freelancing trainer, university visiting lecturer
 - 🎓 BCS Software Engineering, Rana University — **CGPA 3.97, Grade A+**
 - 📚 Author of *Human and Machine*; research on agentic-AI error propagation under peer review
@@ -45,10 +45,27 @@ I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building i
 | [Noor Math Tiny v1.0](https://huggingface.co/Noor-Khan) | Arithmetic reasoning | small | **88.98%** exact-match |
 | [Noor Code Tiny v1.0](https://huggingface.co/Noor-Khan/noor-code-tiny-v1.0) | Python code LM (Transformer) | 14,469,120 | val loss **0.7323** · ppl **2.08** |
 | [Noor Emotion Tiny v1.0](https://huggingface.co/Noor-Khan/noor-emotion-tiny-v1.0) | Emotion classification, 7 classes | 6,249,735 | **65.12%** acc · macro-F1 **0.597** |
+| [Noor News Small v1.0](https://huggingface.co/Noor-Khan/noor-news-small-v1.0) | News classification, 42 categories (Transformer) | 27,988,394 | **62.55%** acc · macro-F1 **0.520** |
 | Noor Nano · Mini · Wiki · Vision · Medium v1.0 | Language & vision foundations | small | published on Hugging Face |
 
 <div align="center">
 <a href="https://huggingface.co/Noor-Khan"><img src="https://img.shields.io/badge/All%20models-Noor--Khan-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face models"/></a>
+</div>
+
+---
+
+## 📚 Open Datasets I Built
+
+> Clean, documented, license-stated — real rows, no inflated numbers.
+
+| Dataset | Rows | What it is |
+|---|---:|---|
+| [Noor Pashto Corpus v1.0](https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0) | 488,956 | Clean Pashto text corpus, 12.75M words, train/val/test splits |
+| Noor Cricket Dataset v1.0 | 2.24M deliveries | Ball-by-ball international cricket, 6,357 matches (Cricsheet, attributed) |
+| 7 more cleaned datasets | — | Housing, wine quality, salary and synthetic house-price data, all documented |
+
+<div align="center">
+<a href="https://huggingface.co/Noor-Khan/datasets"><img src="https://img.shields.io/badge/All%20datasets-Noor--Khan-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face datasets"/></a>
 </div>
 
 ---
