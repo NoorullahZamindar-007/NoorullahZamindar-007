@@ -37,16 +37,22 @@ I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building i
 ## 🧠 Models I Trained From Scratch
 
 > Every model below was designed, trained, and evaluated by me — honest metrics, no inflated numbers.
+> Hugging Face: **30 model repositories** in total — the **11 below were trained from scratch**; the remaining repositories are fine-tunes and learning projects, labelled as such. **9 public datasets.** Website: https://noorullahzamindar-007.github.io/Portfolio/
+
 
 | Model | Task | Parameters | Result |
 |---|---|---:|---|
 | [Noor Digit Vision v1.0](https://huggingface.co/Noor-Khan/noor-digit-vision-v1.0) | MNIST digit recognition (residual CNN) | 323,890 | **99.63%** test accuracy |
 | [Noor Fashion Vision v1.0](https://huggingface.co/Noor-Khan/noor-fashion-vision-v1.0) | Fashion-MNIST (residual CNN) | 870,122 | **94.69%** test accuracy |
-| [Noor Math Tiny v1.0](https://huggingface.co/Noor-Khan) | Arithmetic reasoning | small | **88.98%** exact-match |
+| [Noor Math Tiny v1.0](https://huggingface.co/Noor-Khan/noor-math-tiny-v1.0) | Arithmetic reasoning | small | **88.98%** exact-match |
 | [Noor Code Tiny v1.0](https://huggingface.co/Noor-Khan/noor-code-tiny-v1.0) | Python code LM (Transformer) | 14,469,120 | val loss **0.7323** · ppl **2.08** |
 | [Noor Emotion Tiny v1.0](https://huggingface.co/Noor-Khan/noor-emotion-tiny-v1.0) | Emotion classification, 7 classes | 6,249,735 | **65.12%** acc · macro-F1 **0.597** |
 | [Noor News Small v1.0](https://huggingface.co/Noor-Khan/noor-news-small-v1.0) | News classification, 42 categories (Transformer) | 27,988,394 | **62.55%** acc · macro-F1 **0.520** |
-| Noor Nano · Mini · Wiki · Vision · Medium v1.0 | Language & vision foundations | small | published on Hugging Face |
+| [Noor Nano v1.0](https://huggingface.co/Noor-Khan/noor-nano-v1.0) | Language model (Transformer) | 10,492,416 | published with real metrics |
+| [Noor Mini v1.0](https://huggingface.co/Noor-Khan/noor-mini-v1.0) | Language model (Transformer) | 25.2M | published with real metrics |
+| [Noor Wiki v1.0](https://huggingface.co/Noor-Khan/noor-wiki-v1.0) | Language model, WikiText-2 (Transformer) | 25,178,880 | published with real metrics |
+| [Noor Vision v1.0](https://huggingface.co/Noor-Khan/noor-vision-v1.0) | Vision Transformer | 4.77M | test accuracy **0.7542** |
+| [Noor Medium v1.0](https://huggingface.co/Noor-Khan/noor-medium-v1.0) | Language model (Transformer) | — | published with real metrics |
 
 <div align="center">
 <a href="https://huggingface.co/Noor-Khan"><img src="https://img.shields.io/badge/All%20models-Noor--Khan-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face models"/></a>
@@ -67,6 +73,15 @@ I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building i
 <div align="center">
 <a href="https://huggingface.co/Noor-Khan/datasets"><img src="https://img.shields.io/badge/All%20datasets-Noor--Khan-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face datasets"/></a>
 </div>
+
+---
+
+## 📄 Research Publications
+
+- *Beyond Accuracy in Low-Resource LLM Evaluation: A Structured Critical Review and Reliability-Centered Framework* — Interkoneksi 4(2), 2026 · [DOI 10.61166/interkoneksi.v4i2.96](https://doi.org/10.61166/interkoneksi.v4i2.96)
+- *Synthetic Data Feedback Loops, Model Collapse and Data Quality Degradation: A Systematic Review* — INTERDISIPLIN 3(6), 2026 · [DOI 10.61166/interdisiplin.v3i6.168](https://doi.org/10.61166/interdisiplin.v3i6.168)
+- *Human and Machine* — book, co-authored with Dr. Abdul Basir Mohmmad
+- Agentic-AI error-propagation research — under peer review, not yet published
 
 ---
 
@@ -112,6 +127,8 @@ I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building i
 ---
 
 ## 🚀 Featured Work
+
+- 🌐 **[Personal website](https://noorullahzamindar-007.github.io/Portfolio/)** — projects, models, datasets and research
 
 - 🤖 **[ARK AI](https://ark-ai-255.pages.dev/)** — AI-first technology company: Knowledge AI, Insight, Automate · [LinkedIn](https://www.linkedin.com/company/ark-ai-af/)
 - 📄 **Chat with PDF (RAG)** — retrieval-augmented document Q&A with vector search
