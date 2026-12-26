@@ -25,11 +25,11 @@
 I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building intelligent systems with **AI agents, LLMs, and computer vision** — and training **small models from scratch**, not just calling APIs.
 
 - 🚀 **Founder @ [ARK AI](https://ark-ai-255.pages.dev/)** — *Understanding Reality Through Intelligence* (Los Angeles · Kabul, remote)
-- 🧠 **11 models trained from scratch and published** on [Hugging Face](https://huggingface.co/Noor-Khan), each with real evaluation metrics
+- 🧠 **12 models trained from scratch and published** on [Hugging Face](https://huggingface.co/Noor-Khan), each with real evaluation metrics
 - 🤖 AI/ML trainer & researcher — UNDP online volunteer (2025), Islamic Relief freelancing trainer, university visiting lecturer
 - 🎓 BCS Software Engineering, Rana University — **CGPA 3.97, Grade A+**
 - 📚 Author of *Human and Machine*; research on agentic-AI error propagation under peer review
-- 🌍 Native Pashto · fluent Dari, Urdu & English
+- 🌍 Native Pashto · fluent Dari, Urdu & English — building open Pashto & Dari AI resources ([status page](https://noorullahzamindar-007.github.io/Portfolio/dari-ai.html))
 - 💼 Open to **remote AI / ML / Data Science roles** worldwide
 
 ---
@@ -37,7 +37,7 @@ I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building i
 ## 🧠 Models I Trained From Scratch
 
 > Every model below was designed, trained, and evaluated by me — honest metrics, no inflated numbers.
-> Hugging Face: **30 model repositories** in total — the **11 below were trained from scratch**; the remaining repositories are fine-tunes and learning projects, labelled as such. **9 public datasets.** Website: https://noorullahzamindar-007.github.io/Portfolio/
+> Hugging Face: **31 model repositories** in total — the **12 below were trained from scratch**; the remaining repositories are fine-tunes and learning projects, labelled as such. **9 public datasets.** Website: https://noorullahzamindar-007.github.io/Portfolio/
 
 
 | Model | Task | Parameters | Result |
@@ -48,6 +48,7 @@ I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building i
 | [Noor Code Tiny v1.0](https://huggingface.co/Noor-Khan/noor-code-tiny-v1.0) | Python code LM (Transformer) | 14,469,120 | val loss **0.7323** · ppl **2.08** |
 | [Noor Emotion Tiny v1.0](https://huggingface.co/Noor-Khan/noor-emotion-tiny-v1.0) | Emotion classification, 7 classes | 6,249,735 | **65.12%** acc · macro-F1 **0.597** |
 | [Noor News Small v1.0](https://huggingface.co/Noor-Khan/noor-news-small-v1.0) | News classification, 42 categories (Transformer) | 27,988,394 | **62.55%** acc · macro-F1 **0.520** |
+| [Noor Sentiment Small v1.0](https://huggingface.co/Noor-Khan/noor-sentiment-small-v1.0) | Sentiment classification, Amazon Polarity (Transformer) | 37,446,658 | **91.3%** acc · macro-F1 **0.913** |
 | [Noor Nano v1.0](https://huggingface.co/Noor-Khan/noor-nano-v1.0) | Language model (Transformer) | 10,492,416 | published with real metrics |
 | [Noor Mini v1.0](https://huggingface.co/Noor-Khan/noor-mini-v1.0) | Language model (Transformer) | 25.2M | published with real metrics |
 | [Noor Wiki v1.0](https://huggingface.co/Noor-Khan/noor-wiki-v1.0) | Language model, WikiText-2 (Transformer) | 25,178,880 | published with real metrics |
@@ -67,7 +68,7 @@ I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building i
 | Dataset | Rows | What it is |
 |---|---:|---|
 | [Noor Pashto Corpus v1.0](https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0) | 488,956 | Clean Pashto text corpus, 12.75M words, train/val/test splits |
-| Noor Cricket Dataset v1.0 | 2.24M deliveries | Ball-by-ball international cricket, 6,357 matches (Cricsheet, attributed) |
+| [Noor Cricket Dataset v1.0](https://huggingface.co/datasets/Noor-Khan/noor-cricket-dataset-v1.0) | 2.24M deliveries | Ball-by-ball international cricket, 6,357 matches (Cricsheet, attributed) |
 | 7 more cleaned datasets | — | Housing, wine quality, salary and synthetic house-price data, all documented |
 
 <div align="center">
@@ -82,6 +83,7 @@ I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building i
 - *Synthetic Data Feedback Loops, Model Collapse and Data Quality Degradation: A Systematic Review* — INTERDISIPLIN 3(6), 2026 · [DOI 10.61166/interdisiplin.v3i6.168](https://doi.org/10.61166/interdisiplin.v3i6.168)
 - *Human and Machine* — book, co-authored with Dr. Abdul Basir Mohmmad
 - Agentic-AI error-propagation research — under peer review, not yet published
+- Research profiles: [ORCID 0009-0008-6859-6740](https://orcid.org/0009-0008-6859-6740) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=7aVrKisAAAAJ)
 
 ---
 
