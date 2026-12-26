@@ -67,7 +67,7 @@ I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building i
 | Dataset | Rows | What it is |
 |---|---:|---|
 | [Noor Pashto Corpus v1.0](https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0) | 488,956 | Clean Pashto text corpus, 12.75M words, train/val/test splits |
-| Noor Cricket Dataset v1.0 | 2.24M deliveries | Ball-by-ball international cricket, 6,357 matches (Cricsheet, attributed) |
+| [Noor Cricket Dataset v1.0](https://huggingface.co/datasets/Noor-Khan/noor-cricket-dataset-v1.0) | 2.24M deliveries | Ball-by-ball international cricket, 6,357 matches (Cricsheet, attributed) |
 | 7 more cleaned datasets | — | Housing, wine quality, salary and synthetic house-price data, all documented |
 
 <div align="center">
@@ -82,6 +82,7 @@ I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building i
 - *Synthetic Data Feedback Loops, Model Collapse and Data Quality Degradation: A Systematic Review* — INTERDISIPLIN 3(6), 2026 · [DOI 10.61166/interdisiplin.v3i6.168](https://doi.org/10.61166/interdisiplin.v3i6.168)
 - *Human and Machine* — book, co-authored with Dr. Abdul Basir Mohmmad
 - Agentic-AI error-propagation research — under peer review, not yet published
+- Research profiles: [ORCID 0009-0008-6859-6740](https://orcid.org/0009-0008-6859-6740) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=7aVrKisAAAAJ)
 
 ---
 
