@@ -25,7 +25,7 @@
 I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building intelligent systems with **AI agents, LLMs, and computer vision** — and training **small models from scratch**, not just calling APIs.
 
 - 🚀 **Founder @ [ARK AI](https://ark-ai-255.pages.dev/)** — *Understanding Reality Through Intelligence* (Los Angeles · Kabul, remote)
-- 🧠 **12 models trained from scratch and published** on [Hugging Face](https://huggingface.co/Noor-Khan), each with real evaluation metrics
+- 🧠 **15 models trained from scratch and published** on [Hugging Face](https://huggingface.co/Noor-Khan), each with real evaluation metrics
 - 🤖 AI/ML trainer & researcher — UNDP online volunteer (2025), Islamic Relief freelancing trainer, university visiting lecturer
 - 🎓 BCS Software Engineering, Rana University — **CGPA 3.97, Grade A+**
 - 📚 Author of *Human and Machine*; research on agentic-AI error propagation under peer review
@@ -37,7 +37,7 @@ I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building i
 ## 🧠 Models I Trained From Scratch
 
 > Every model below was designed, trained, and evaluated by me — honest metrics, no inflated numbers.
-> Hugging Face: **31 model repositories** in total — the **12 below were trained from scratch**; the remaining repositories are fine-tunes and learning projects, labelled as such. **9 public datasets.** Website: https://noorullahzamindar-007.github.io/Portfolio/
+> The **15 below were trained from scratch**; my other Hugging Face repositories are fine-tunes and learning projects, labelled as such. **9 public datasets.** Website: https://noorullahzamindar-007.github.io/Portfolio/
 
 
 | Model | Task | Parameters | Result |
@@ -48,6 +48,9 @@ I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building i
 | [Noor Code Tiny v1.0](https://huggingface.co/Noor-Khan/noor-code-tiny-v1.0) | Python code LM (Transformer) | 14,469,120 | val loss **0.7323** · ppl **2.08** |
 | [Noor Emotion Tiny v1.0](https://huggingface.co/Noor-Khan/noor-emotion-tiny-v1.0) | Emotion classification, 7 classes | 6,249,735 | **65.12%** acc · macro-F1 **0.597** |
 | [Noor News Small v1.0](https://huggingface.co/Noor-Khan/noor-news-small-v1.0) | News classification, 42 categories (Transformer) | 27,988,394 | **62.55%** acc · macro-F1 **0.520** |
+| [Noor Code Review Medium v1.0](https://huggingface.co/Noor-Khan/noor-code-review-medium-v1.0) | Python code-review classification, 4 categories — clean/defect/security/readability (Transformer encoder) | 38,067,204 | calibrated test macro-F1 **0.655** (silver labels, audit-sample precision not yet checked; not comparable to Small 6-class, not production) |
+| [Noor Code Review Small v1.0](https://huggingface.co/Noor-Khan/noor-code-review-small-v1.0) | Python code-review classification, 6 categories, real-data labels (Transformer encoder) | 17,088,774 | **56.79%** acc · macro-F1 **0.465** held-out test — honest weak-label ceiling, not production |
+| [Noor Code Review Tiny v1.0](https://huggingface.co/Noor-Khan/noor-code-review-tiny-v1.0) | Python code-review classification, 6 categories (Transformer encoder) | 2,598,150 | **100%** acc · macro-F1 **1.000** on held-out *synthetic* test (teaching benchmark, not production) |
 | [Noor Sentiment Small v1.0](https://huggingface.co/Noor-Khan/noor-sentiment-small-v1.0) | Sentiment classification, Amazon Polarity (Transformer) | 37,446,658 | **91.3%** acc · macro-F1 **0.913** |
 | [Noor Nano v1.0](https://huggingface.co/Noor-Khan/noor-nano-v1.0) | Language model (Transformer) | 10,492,416 | published with real metrics |
 | [Noor Mini v1.0](https://huggingface.co/Noor-Khan/noor-mini-v1.0) | Language model (Transformer) | 25.2M | published with real metrics |
@@ -131,6 +134,7 @@ I am an **AI Engineer & Data Scientist** from **Kabul, Afghanistan**, building i
 ## 🚀 Featured Work
 
 - 🌐 **[Personal website](https://noorullahzamindar-007.github.io/Portfolio/)** — projects, models, datasets and research
+- 🇦🇫 **[AI in Afghanistan — guide](https://noorullahzamindar-007.github.io/Portfolio/afghanistan-ai.html)** — honest ecosystem guide: people, companies, Pashto & Dari AI resources · [Dari AI status](https://noorullahzamindar-007.github.io/Portfolio/dari-ai.html)
 
 - 🤖 **[ARK AI](https://ark-ai-255.pages.dev/)** — AI-first technology company: Knowledge AI, Insight, Automate · [LinkedIn](https://www.linkedin.com/company/ark-ai-af/)
 - 📄 **Chat with PDF (RAG)** — retrieval-augmented document Q&A with vector search
